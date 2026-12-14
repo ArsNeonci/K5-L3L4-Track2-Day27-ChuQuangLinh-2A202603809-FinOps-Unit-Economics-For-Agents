@@ -1,0 +1,5 @@
+candidate,eval_score,p95_latency_ms,p95_ttft_ms,cost_per_resolved,savings,passed,reasons,exit_code
+cut_cascade_th06,0.905,3900,700,0.00199,0.757020757020757,True,,0
+cut_haiku_only,0.818,1900,300,0.00049,0.9401709401709402,False,"eval_below_min, eval_regression",1
+cut_prefix_order_id_first,0.92,3350,560,0.0091,-0.11111111111111116,False,no_savings,1
+cut_scale_to_zero,0.92,9400,8900,0.0068,0.16971916971916967,False,"latency_p95, ttft_p95",1
